@@ -1,0 +1,30 @@
+﻿feature,mean_abs_shap,label
+prior_paid_ratio,0.2682438198180313,Tỷ lệ gốc cũ đã trả
+credit_score,0.21465870994000802,Điểm tín dụng bureau
+inquiries_6m,0.20288971081482365,Số lần hỏi vay 6 tháng
+monthly_income,0.17869184686155296,Thu nhập tháng
+dti,0.12404099765001433,Tỷ lệ nợ/thu nhập (DTI)
+dti_after_loan,0.11797140762890382,DTI sau khi vay thêm
+loan_to_income,0.10785769249719908,Khoản vay/thu nhập năm
+trades_opened_6m,0.10541517383864075,Số khoản mở mới 6 tháng
+customer_type,0.10337745769000245,Loại khách hàng
+amount_delinquent,0.10247417125144512,Số tiền đang trễ hạn
+open_revolving_accounts,0.05356160836183573,Số tài khoản quay vòng
+available_bankcard_credit,0.051640878326805625,Hạn mức thẻ còn trống
+revolving_to_income,0.04784839558043556,Dư nợ quay vòng/thu nhập năm
+total_lines_7y,0.04434795011029143,Tổng dòng tín dụng 7 năm
+bankcard_utilization,0.03921537569130913,Tỷ lệ sử dụng hạn mức thẻ
+credit_age_months,0.036347625105435696,Tuổi lịch sử tín dụng (tháng)
+open_lines,0.035584743898078884,Số dòng tín dụng đang mở
+total_inquiries,0.030343361406480796,Tổng số lần hỏi vay
+employment_months,0.02730887526353952,Thâm niên công việc (tháng)
+trades_never_delinquent_pct,0.023598087699997664,Tỷ lệ khoản chưa từng trễ
+revolving_balance,0.02311107062511176,Dư nợ quay vòng
+current_delinquencies,0.01936251583879138,Số khoản đang trễ hạn
+purpose_group,0.017653233992226684,Mục đích vay
+delinquencies_7y,0.017607166702909623,Số lần trễ hạn 7 năm
+public_records_10y,0.006712197360520639,Hồ sơ xấu công khai 10 năm
+employment_group,0.004772557673386856,Tình trạng việc làm
+is_homeowner,0.0011886641280755615,Sở hữu nhà
+public_records_12m,0.0006435895306678366,Hồ sơ xấu công khai 12 tháng
+income_verifiable,0.00026138608463842426,Chứng minh được thu nhập

@@ -1,0 +1,27 @@
+﻿quarter,level,metric,value,action,version
+2013Q1,Cảnh báo,Thực tế/dự báo,0.7055787774479704,Hiệu chỉnh lại PD,v1
+2013Q1,Cảnh báo,Gini,0.3141841348820791,"So với mô hình thách thức, cân nhắc xây lại",v1
+2013Q2,Cảnh báo,PSI điểm số,0.19824490243592174,Xem biến nào trôi mạnh nhất ở bảng PSI từng biến,v1
+2013Q3,Báo động,PSI biến: Số dòng tín dụng đang mở,0.25849696766131136,Kiểm tra nguồn dữ liệu và tỷ lệ trống,v1
+2013Q3,Cảnh báo,PSI điểm số,0.1663674382386375,Xem biến nào trôi mạnh nhất ở bảng PSI từng biến,v1
+2013Q4,Báo động,PSI biến: Thay đổi điểm so với lần vay trước,1.789600028354199,Kiểm tra nguồn dữ liệu và tỷ lệ trống,v1
+2013Q4,Báo động,PSI biến: Khoản vay/thu nhập năm,0.3935723216168749,Kiểm tra nguồn dữ liệu và tỷ lệ trống,v1
+2013Q4,Báo động,PSI điểm số,0.3463575314045146,Xem biến nào trôi mạnh nhất ở bảng PSI từng biến,v1
+2013Q4,Báo động,PSI biến: Số dòng tín dụng đang mở,0.30083399895918617,Kiểm tra nguồn dữ liệu và tỷ lệ trống,v1
+2014Q1,Báo động,PSI biến: Thay đổi điểm so với lần vay trước,1.5479735433179782,Kiểm tra nguồn dữ liệu và tỷ lệ trống,v1
+2014Q1,Báo động,PSI biến: Khoản vay/thu nhập năm,0.5256575932247973,Kiểm tra nguồn dữ liệu và tỷ lệ trống,v1
+2014Q1,Báo động,PSI điểm số,0.3486290504080133,Xem biến nào trôi mạnh nhất ở bảng PSI từng biến,v1
+2014Q1,Báo động,PSI biến: Số dòng tín dụng đang mở,0.34181837251465036,Kiểm tra nguồn dữ liệu và tỷ lệ trống,v1
+2013Q1,Cảnh báo,Thực tế/dự báo,0.7095903799322061,Hiệu chỉnh lại PD,v2
+2013Q1,Cảnh báo,Gini,0.3173569903679674,"So với mô hình thách thức, cân nhắc xây lại",v2
+2013Q2,Cảnh báo,PSI điểm số,0.19202888374623361,Xem biến nào trôi mạnh nhất ở bảng PSI từng biến,v2
+2013Q3,Báo động,PSI biến: Số dòng tín dụng đang mở,0.25849696766131136,Kiểm tra nguồn dữ liệu và tỷ lệ trống,v2
+2013Q3,Cảnh báo,PSI điểm số,0.15622151423119054,Xem biến nào trôi mạnh nhất ở bảng PSI từng biến,v2
+2013Q4,Báo động,PSI biến: Khoản vay/thu nhập năm,0.3935723216168749,Kiểm tra nguồn dữ liệu và tỷ lệ trống,v2
+2013Q4,Báo động,PSI biến: Số dòng tín dụng đang mở,0.30083399895918617,Kiểm tra nguồn dữ liệu và tỷ lệ trống,v2
+2013Q4,Báo động,PSI biến: Tỷ lệ gốc cũ đã trả,0.2623552524400254,Kiểm tra nguồn dữ liệu và tỷ lệ trống,v2
+2013Q4,Cảnh báo,PSI điểm số,0.1991948924510299,Xem biến nào trôi mạnh nhất ở bảng PSI từng biến,v2
+2014Q1,Báo động,PSI biến: Khoản vay/thu nhập năm,0.5256575932247973,Kiểm tra nguồn dữ liệu và tỷ lệ trống,v2
+2014Q1,Báo động,PSI biến: Số dòng tín dụng đang mở,0.34181837251465036,Kiểm tra nguồn dữ liệu và tỷ lệ trống,v2
+2014Q1,Báo động,PSI biến: Tỷ lệ gốc cũ đã trả,0.3331873381552286,Kiểm tra nguồn dữ liệu và tỷ lệ trống,v2
+2014Q1,Cảnh báo,PSI điểm số,0.21905654664421967,Xem biến nào trôi mạnh nhất ở bảng PSI từng biến,v2

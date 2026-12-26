@@ -1,0 +1,4 @@
+﻿model,cv_auc,params
+Random Forest,0.7156308051670626,"{""min_samples_leaf"": 40, ""max_features"": 0.2, ""max_depth"": 8}"
+XGBoost,0.7255588962849007,"{""subsample"": 0.7, ""reg_lambda"": 5, ""n_estimators"": 350, ""min_child_weight"": 5, ""max_depth"": 4, ""learning_rate"": 0.03, ""colsample_bytree"": 0.7}"
+LightGBM,0.7271488035416078,"{""subsample"": 0.7, ""reg_lambda"": 5, ""num_leaves"": 6, ""n_estimators"": 500, ""min_child_samples"": 200, ""learning_rate"": 0.02, ""colsample_bytree"": 0.7}"

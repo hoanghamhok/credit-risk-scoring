@@ -1,0 +1,5 @@
+﻿customer_type,n_loans,n_bad,bad_rate_pct
+"Khách cũ, luôn trả đúng hạn",10541,467,4.43
+Khách mới,28006,2011,7.18
+"Khách cũ, từng trễ từ 1 tháng",292,21,7.19
+"Khách cũ, từng trễ dưới 1 tháng",2085,159,7.63

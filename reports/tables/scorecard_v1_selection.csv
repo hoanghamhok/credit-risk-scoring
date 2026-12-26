@@ -1,0 +1,33 @@
+﻿feature,label,iv,decision
+monthly_income,Thu nhập tháng,0.17722971162830942,Giữ lại
+credit_score,Điểm tín dụng bureau,0.13124988345622196,Giữ lại
+prior_score_change,Thay đổi điểm so với lần vay trước,0.1156142537077085,Giữ lại
+prior_paid_ratio,Tỷ lệ gốc cũ đã trả,0.10902412174389498,Loại: trùng thông tin với 'Thay đổi điểm so với lần vay trước'
+inquiries_6m,Số lần hỏi vay 6 tháng,0.10597938648188018,Giữ lại
+dti,Tỷ lệ nợ/thu nhập (DTI),0.08079093337268627,Giữ lại
+dti_after_loan,DTI sau khi vay thêm,0.08014192595335169,Loại: trùng thông tin với 'Tỷ lệ nợ/thu nhập (DTI)'
+customer_type,Loại khách hàng,0.07415641562122711,Loại: trùng thông tin với 'Thay đổi điểm so với lần vay trước'
+open_lines,Số dòng tín dụng đang mở,0.07014946169183109,Giữ lại
+available_bankcard_credit,Hạn mức thẻ còn trống,0.06735243102840605,Giữ lại
+open_revolving_accounts,Số tài khoản quay vòng,0.06725978570503996,Loại: trùng thông tin với 'Số dòng tín dụng đang mở'
+trades_opened_6m,Số khoản mở mới 6 tháng,0.06277163598094278,Giữ lại
+loan_to_income,Khoản vay/thu nhập năm,0.049676843150970935,Giữ lại
+revolving_balance,Dư nợ quay vòng,0.048457668825316144,Loại: ngược chiều nghiệp vụ
+loan_amount,Số tiền vay,0.04243817265349588,Loại: biến chính sách của nền tảng
+amount_delinquent,Số tiền đang trễ hạn,0.0379826316520558,Giữ lại
+total_lines_7y,Tổng dòng tín dụng 7 năm,0.037916974784013416,Giữ lại
+revolving_to_income,Dư nợ quay vòng/thu nhập năm,0.03682593778006161,Loại: ngược chiều nghiệp vụ
+current_delinquencies,Số khoản đang trễ hạn,0.034609298346676275,Loại: trùng thông tin với 'Số tiền đang trễ hạn'
+income_verifiable,Chứng minh được thu nhập,0.03435273947543879,Loại: trùng thông tin với 'Tỷ lệ nợ/thu nhập (DTI)'
+is_homeowner,Sở hữu nhà,0.031984483595827035,Loại: hệ số hồi quy sai dấu
+employment_group,Tình trạng việc làm,0.029102404032403936,Loại: hệ số hồi quy sai dấu
+total_inquiries,Tổng số lần hỏi vay,0.021876853324700695,Giữ lại
+bankcard_utilization,Tỷ lệ sử dụng hạn mức thẻ,0.019641732390388193,"Loại: IV dưới 0,02"
+employment_months,Thâm niên công việc (tháng),0.014209050101064078,"Loại: IV dưới 0,02"
+trades_never_delinquent_pct,Tỷ lệ khoản chưa từng trễ,0.010838442629431557,"Loại: IV dưới 0,02"
+public_records_10y,Hồ sơ xấu công khai 10 năm,0.009379644706273347,"Loại: IV dưới 0,02"
+purpose_group,Mục đích vay,0.006569907931624099,"Loại: IV dưới 0,02"
+delinquencies_7y,Số lần trễ hạn 7 năm,0.005681835859093897,"Loại: IV dưới 0,02"
+credit_age_months,Tuổi lịch sử tín dụng (tháng),0.00362735450992569,"Loại: IV dưới 0,02"
+public_records_12m,Hồ sơ xấu công khai 12 tháng,0.0,"Loại: IV dưới 0,02"
+term,Kỳ hạn vay (tháng),0.0,Loại: biến chính sách của nền tảng

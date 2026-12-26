@@ -1,0 +1,56 @@
+# Toàn bộ tham số của dự án. Muốn đổi giả định thì sửa ở đây, không sửa trong code.
+seed: 42
+
+data:
+  url: https://s3.amazonaws.com/udacity-hosted-downloads/ud651/prosperLoanData.csv
+  sha256: 71c1c1931f65bc4d2e3a8f3603d865e074e327b2271590f3a06829197b9cce0f
+
+target:
+  # Prosper đóng cửa cuối 2008 và mở lại từ 7/2009 với quy trình thẩm định mới,
+  # nên khoản vay trước mốc này thuộc một quần thể khác và không dùng để xây mô hình.
+  observation_start: "2009-07-01"
+  snapshot_date: "2014-03-10"      # ngày chốt dữ liệu
+  performance_months: 12           # "xấu" = bị xoá nợ/vỡ nợ trong 12 tháng đầu
+
+split:
+  oot_start: "2012-07-01"          # từ mốc này là tập ngoài thời gian (OOT)
+  test_size: 0.30                  # tỷ lệ tập test cắt từ tập phát triển, tách theo khách hàng
+
+woe:
+  max_prebins: 20
+  min_bin_pct: 0.05                # mỗi nhóm có ít nhất 5% số hồ sơ
+  max_bins: 6
+  merge_pvalue: 0.10               # gộp hai nhóm kề nhau nếu chi-square không phân biệt được
+
+selection:
+  iv_min: 0.02                     # dưới mức này coi như không có sức dự báo
+  corr_max: 0.60                   # tương quan giữa hai biến (đã đổi sang WoE)
+  pvalue_max: 0.05
+
+scorecard:
+  base_score: 600                  # 600 điểm ứng với odds tốt:xấu = 15:1
+  base_odds: 15
+  pdo: 40                          # cứ thêm 40 điểm thì odds tăng gấp đôi
+
+  grades: {A: 660, B: 630, C: 600, D: 570}   # điểm tối thiểu của từng hạng, dưới D là E
+
+  # v1 dùng mọi biến. Giám sát cho thấy nguồn của prior_score_change bị đứt từ 9/2013,
+  # nên v2 xây lại không có biến này. v2 là bản đang dùng để chấm điểm.
+  versions:
+    v1: []
+    v2: [prior_score_change]
+  champion: v2
+
+business:
+  cost_of_funds: 0.10              # giả định, bằng lãi suất trái phiếu F88 phát hành ra công chúng năm 2026
+  policy: {A: Duyệt, B: Duyệt, C: Duyệt, D: Thẩm định thêm, E: Từ chối}
+
+segmentation:
+  n_segments: 5
+
+monitoring:
+  psi_warning: 0.10
+  psi_alert: 0.25
+  gini_drop: 0.10                  # Gini thấp hơn tập test quá mức này thì cảnh báo
+  calibration_gap: 0.20            # tỷ lệ xấu thực tế lệch quá 20% so với PD dự báo
+  min_bad: 100                     # quý có ít khách xấu hơn thì không kết luận về Gini
