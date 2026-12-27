@@ -1,4 +1,4 @@
-# Chấm điểm tín dụng từ A đến Z
+# Chấm điểm tín dụng 
 
 Hệ thống chấm điểm tín dụng hoàn chỉnh trên dữ liệu thật của nền tảng cho vay Prosper (Mỹ): nạp kho dữ liệu SQL, xây scorecard WoE/IV, so với XGBoost và LightGBM, chọn mức cắt theo lợi nhuận, phân khúc khách hàng, chấm điểm qua API và giám sát mô hình sau triển khai.
 
